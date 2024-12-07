@@ -6,7 +6,7 @@
 ## 📋 Plan Rozwoju
 **Plan rozwoju** jest szczegółowo opisany zarówno w **języku polskim**, jak i **angielskim**. Możesz zapoznać się z planem, aby poznać roadmapę projektu, kamienie milowe oraz funkcje, które będą implementowane w różnych etapach.
 
-### [Plan Rozwoju](Development-Plan)
+### [Plan Rozwoju](Plan-Rozwoju)
 Zobacz szczegółowy plan rozwoju projektu i kamienie milowe.
 
 ## 🛠 Technologie Użyte w Projekcie
